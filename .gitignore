@@ -1,0 +1,21 @@
+# Local inputs, cached files and model outputs
+data/
+dataset/
+*.csv
+*.pkl
+*.np[yz]
+*.parquet
+*.zip
+*.joblib
+*.h5
+*.pt
+*.npy
+*.npz
+.venv/
+.env*
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.ipython/
+.vscode/
+.idea/
